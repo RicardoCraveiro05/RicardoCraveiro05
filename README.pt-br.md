@@ -79,11 +79,16 @@
     <th>Status</th>
   </tr>
 
-  <tr>
-    <td>🏥 <strong>N8N - FLOW extract PDF </strong></td>
-    <td>AI-PDF-N8N-Google Sheets-Anthropic</td>
-    <td>Sucessul</td>
-  </tr>
+ <tr>
+  <td>🏥 <strong>N8N - FLOW extract PDF</strong></td>
+  <td>AI • PDF • n8n • Google Sheets • Anthropic</td>
+  <td>Successful</td>
+</tr>
+<tr>
+  <td>🎮 <strong><a href="https://github.com/RicardoCraveiro05/lol-data-pipeline">LoL Data Pipeline</a></strong></td>
+  <td>Riot API • Python • PostgreSQL • dbt • Power BI</td>
+  <td>In progress</td>
+</tr>
 
 <p align="center">
   <a href="https://github.com/RicardoCraveiro05?tab=repositories">
