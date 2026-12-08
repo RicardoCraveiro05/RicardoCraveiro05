@@ -80,7 +80,7 @@
   </tr>
 
  <tr>
-  <td>🏥 <strong>N8N - FLOW extract PDF</strong></td>
+  <td>🏥 <strong><a href="https://github.com/RicardoCraveiro05/n8n-pdf-ai-data-pipeline">N8N - FLOW extract PDF</a></strong></td>
   <td>AI • PDF • n8n • Google Sheets • Anthropic</td>
   <td>Successful</td>
 </tr>
