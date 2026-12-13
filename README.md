@@ -87,7 +87,7 @@
 <tr>
   <td>🎮 <strong><a href="https://github.com/RicardoCraveiro05/lol-data-pipeline">LoL Data Pipeline</a></strong></td>
   <td>Riot API • Python • PostgreSQL • dbt • Power BI</td>
-  <td>In progress</td>
+  <td>Successfultd>
 </tr>
 
 <p align="center">
